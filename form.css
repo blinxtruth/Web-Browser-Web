@@ -1,0 +1,33 @@
+body{
+  background-color: black;
+  font-family: times new roman;
+  padding: 10px; color: goldenrod;
+}
+nav{
+  background: whitesmoke; width: 7cm;
+  color: black
+}
+h1{
+  display: flex; align-self: center;
+}
+input{
+  box sizing: width: 200cm; height: 0.5cm;
+  background-color: black;
+  padding: 0.15cm by 80cm;
+  page-break-before: 4cm;
+}
+button{
+  background-color: black; color: goldenrod;
+}
+button:active{
+  background-color: goldenrod; color: black;
+}
+body:h1{
+  align-content: centre;
+  font-family: arial back;
+}
+main{
+  background-color: gold; color: black;
+  display: flex;
+  word-break: 1cm;
+}
